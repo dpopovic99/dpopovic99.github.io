@@ -1,0 +1,138 @@
+
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font-sans)}
+  .site{max-width:680px;margin:0 auto;padding:2rem 1.5rem 4rem}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding-bottom:2rem;border-bottom:0.5px solid var(--color-border-tertiary)}
+  .nav-name{font-family:var(--font-mono);font-size:13px;color:var(--color-text-secondary);letter-spacing:0.04em}
+  .nav-links{display:flex;gap:1.5rem}
+  .nav-links a{font-size:13px;color:var(--color-text-secondary);text-decoration:none;transition:color 0.15s}
+  .nav-links a:hover{color:var(--color-text-primary)}
+  .hero{padding:4rem 0 3.5rem}
+  .hero-eyebrow{font-family:var(--font-mono);font-size:12px;color:#BA7517;letter-spacing:0.08em;margin-bottom:1rem;text-transform:uppercase}
+  .hero-name{font-size:clamp(2rem,5vw,3rem);font-weight:500;color:var(--color-text-primary);line-height:1.1;min-height:3.5rem}
+  .hero-name .cursor{display:inline-block;width:2px;height:1em;background:#BA7517;margin-left:2px;vertical-align:-0.1em;animation:blink 1s step-end infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+  .hero-bio{margin-top:1.5rem;font-size:1rem;color:var(--color-text-secondary);line-height:1.7;max-width:480px}
+  .hero-bio span.hl{color:#BA7517;font-weight:500}
+  .divider{height:0.5px;background:var(--color-border-tertiary);margin:0.5rem 0 2.5rem}
+  .section-label{font-family:var(--font-mono);font-size:11px;color:var(--color-text-tertiary);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.5rem}
+  .projects{display:flex;flex-direction:column;gap:0}
+  .project{display:grid;grid-template-columns:1fr auto;align-items:start;padding:1.25rem 0;border-bottom:0.5px solid var(--color-border-tertiary);gap:1rem}
+  .project:first-child{border-top:0.5px solid var(--color-border-tertiary)}
+  .project-title{font-size:15px;font-weight:500;color:var(--color-text-primary);margin-bottom:0.25rem}
+  .project-desc{font-size:13px;color:var(--color-text-secondary);line-height:1.6}
+  .project-tags{display:flex;gap:6px;margin-top:0.5rem;flex-wrap:wrap}
+  .tag{font-family:var(--font-mono);font-size:11px;padding:2px 8px;border:0.5px solid var(--color-border-tertiary);border-radius:3px;color:var(--color-text-tertiary)}
+  .project-link{font-size:13px;color:#BA7517;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:4px}
+  .project-link:hover{text-decoration:underline}
+  .about-section{padding:2.5rem 0 0}
+  .about-text{font-size:15px;color:var(--color-text-secondary);line-height:1.8;max-width:520px}
+  .about-text + .about-text{margin-top:1rem}
+  .contact-section{padding:2.5rem 0 0}
+  .contact-row{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:0.5rem}
+  .contact-link{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--color-text-secondary);text-decoration:none;transition:color 0.15s}
+  .contact-link:hover{color:#BA7517}
+  .contact-link i{font-size:16px}
+  .amber-bar{width:32px;height:2px;background:#BA7517;margin-bottom:1.5rem}
+</style>
+
+<div class="site">
+  <nav class="nav">
+    <span class="nav-name">portfolio.dev</span>
+    <div class="nav-links">
+      <a href="#">projects</a>
+      <a href="#">about</a>
+      <a href="#">contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <p class="hero-eyebrow">CS student · builder · curious mind</p>
+    <h1 class="hero-name"><span id="typed-name"></span><span class="cursor" id="cursor"></span></h1>
+    <div class="amber-bar" style="margin-top:1.25rem;margin-bottom:0"></div>
+    <p class="hero-bio" style="margin-top:1.25rem">
+      I build things for the web and beyond. Currently studying computer science,
+      obsessing over <span class="hl">clean systems</span> and
+      <span class="hl">elegant solutions</span> to hard problems.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+  <p class="section-label">selected projects</p>
+
+  <div class="projects">
+    <div class="project">
+      <div>
+        <p class="project-title">devflow</p>
+        <p class="project-desc">A CLI tool that automates git workflows and enforces commit conventions across teams.</p>
+        <div class="project-tags">
+          <span class="tag">python</span>
+          <span class="tag">cli</span>
+          <span class="tag">bash</span>
+        </div>
+      </div>
+      <a class="project-link" href="#"><i class="ti ti-arrow-up-right" aria-hidden="true"></i> view</a>
+    </div>
+    <div class="project">
+      <div>
+        <p class="project-title">mapnotes</p>
+        <p class="project-desc">Geo-tagged note-taking app — pin thoughts to locations and revisit them on a map.</p>
+        <div class="project-tags">
+          <span class="tag">react</span>
+          <span class="tag">node</span>
+          <span class="tag">maps api</span>
+        </div>
+      </div>
+      <a class="project-link" href="#"><i class="ti ti-arrow-up-right" aria-hidden="true"></i> view</a>
+    </div>
+    <div class="project">
+      <div>
+        <p class="project-title">bytescale</p>
+        <p class="project-desc">Visualizer for sorting and graph algorithms — built to help me actually understand them.</p>
+        <div class="project-tags">
+          <span class="tag">typescript</span>
+          <span class="tag">canvas</span>
+        </div>
+      </div>
+      <a class="project-link" href="#"><i class="ti ti-arrow-up-right" aria-hidden="true"></i> view</a>
+    </div>
+  </div>
+
+  <div class="about-section">
+    <div style="height:2rem"></div>
+    <div class="divider"></div>
+    <p class="section-label">about me</p>
+    <p class="about-text">I'm a computer science student with a soft spot for developer tooling, systems programming, and anything that makes a computer feel faster. When I'm not coding I'm probably reading about compilers or bothering my friends with unsolicited opinions on code style.</p>
+    <p class="about-text" style="margin-top:1rem">Currently looking for <span style="color:#BA7517;font-weight:500">internship opportunities</span> for summer 2026.</p>
+  </div>
+
+  <div class="contact-section">
+    <div style="height:2rem"></div>
+    <div class="divider"></div>
+    <p class="section-label">say hello</p>
+    <div class="contact-row">
+      <a class="contact-link" href="#"><i class="ti ti-mail" aria-hidden="true"></i> email</a>
+      <a class="contact-link" href="#"><i class="ti ti-brand-github" aria-hidden="true"></i> github</a>
+      <a class="contact-link" href="#"><i class="ti ti-brand-linkedin" aria-hidden="true"></i> linkedin</a>
+      <a class="contact-link" href="#"><i class="ti ti-file-cv" aria-hidden="true"></i> résumé</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const name = "Your Name.";
+const el = document.getElementById("typed-name");
+const cur = document.getElementById("cursor");
+let i = 0;
+function type(){
+  if(i < name.length){
+    el.textContent += name[i];
+    i++;
+    setTimeout(type, i === name.length ? 0 : 80 + Math.random()*40);
+  } else {
+    setTimeout(()=>{ cur.style.animation = "none"; cur.style.opacity = "0"; }, 1800);
+  }
+}
+setTimeout(type, 400);
+</script>
